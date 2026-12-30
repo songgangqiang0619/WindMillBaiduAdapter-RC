@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": false,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/4ac23c67e55098d32036dcba55bc2846ce9fbdcc389cba6b083672dd32dee827/WindMillBaiduAdapter.xcframework.zip",
+    "filename": "WindMillBaiduAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "7c8bfd2da1f5135af4bc4e023ca1b828b43b17274f77f055cecc5a9703b8765e",
+      "Sources/BaiduAdapterSupport/Support.swift": "b9075751f1ec949e7cb6c8fa477ac0ebd5dbd9f966256617d8520c2c3e9c7212"
+    },
+    "product": "BaiduAdapter",
+    "repo": "WindMillBaiduAdapter-RC",
+    "sha256": "4ac23c67e55098d32036dcba55bc2846ce9fbdcc389cba6b083672dd32dee827",
+    "tag": "5.12.4",
+    "url": "https://github.com/songgangqiang0619/WindMillBaiduAdapter-RC.git"
+  },
+  "plan_sha256": "85f5fa325bb011bb304cc11df35a8e2c17b67c583874c8e98a0daeb0af601ab1",
+  "sdk_version": "5.12.1",
+  "source_commit": "03c1d2b9d6b4869e7c22c639b49d0db62e72f54f",
+  "status": "rc"
+}
