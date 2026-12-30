@@ -1,1 +1,1 @@
-# WindMillBaiduAdapter-RC-spm
+# WindMillBaiduAdapter-RC
